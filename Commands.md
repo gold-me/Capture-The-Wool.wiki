@@ -10,7 +10,7 @@ A list of what all the commands do and how to use them.
 [Join Team Blue Command](#Join-Team-Blue)  
 [Join Team Red Command](#Join-Team-Red)
 #### Admin Commands:
-[Toggle Admin Command Command](#Toggle-Admin-Command)  
+[Toggle Admin Command](#Toggle-Admin-Command)  
 
 ## Help
 ### Description:
